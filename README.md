@@ -103,7 +103,7 @@ The assembly passed the reported rotation and interference checks.
 
 ## Project duration
 
-Total time spent on the project was approximately 6 hours.
+Total time spent on the project was 6 hours.
 
 ## What I learned
 
