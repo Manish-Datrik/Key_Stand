@@ -1,0 +1,11 @@
+Item Number,Part Name,Material,Quantity,Volume (cm3),Weight (g),Unit Price (USD),Total Price (USD)
+1,Key Hook 1,PLA,1,0.321,0.398,0.0041,0.0041
+2,Key Hook 2,PLA,1,0.321,0.398,0.0041,0.0041
+3,Key Hook 3,PLA,1,0.321,0.398,0.0041,0.0041
+4,Key Hook 4,PLA,1,0.321,0.398,0.0041,0.0041
+5,Key Hook 5,PLA,1,0.321,0.398,0.0041,0.0041
+6,Key Hook 6,PLA,1,0.321,0.398,0.0041,0.0041
+7,Retaining Cap,PLA,1,0.742,0.92,0.0094,0.0094
+8,Rotating Disc,PLA,1,29.775,36.921,0.377,0.377
+9,Wall Mounting Plate,PLA,1,79.703,98.832,1.0091,1.0091
+,TOTAL,PLA,9,112.146,139.061,,1.4201
