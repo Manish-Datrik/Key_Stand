@@ -110,6 +110,8 @@ Total time spent on the project was approximately 6 hours.
 Through this project I gained more experience in creating individual components and connecting them through assembly joints. I also learned how to use revolute joints for rotational movement and rigid joints to keep components connected.
 
 The project helped me understand the importance of component alignment, clearances and movement testing when designing a mechanical product.
+<img width="925" height="529" alt="image" src="https://github.com/user-attachments/assets/30a14852-e57e-4203-b37e-5aad67132be0" />
+
 <img width="940" height="523" alt="image" src="https://github.com/user-attachments/assets/8e5318b5-96d7-4516-be80-740fdf01a311" />
 <img width="858" height="692" alt="image" src="https://github.com/user-attachments/assets/8d3248b4-bf5b-4a2d-8a8f-cca1b87b06e5" />
 
