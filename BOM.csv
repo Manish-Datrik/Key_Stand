@@ -8,4 +8,9 @@ Item Number,Part Name,Material,Quantity,Volume (cm3),Weight (g),Unit Price (USD)
 7,Retaining Cap,PLA,1,0.742,0.92,0.0094,0.0094
 8,Rotating Disc,PLA,1,29.775,36.921,0.377,0.377
 9,Wall Mounting Plate,PLA,1,79.703,98.832,1.0091,1.0091
-,TOTAL,PLA,9,112.146,139.061,,1.4201
+10,Horizontal Support Arm (proposed),PLA,1,,,,
+11,Vertical Centre Shaft (proposed),PLA,1,,,,
+12,"Wall Mounting Screws (M4, provisional)",Steel,4,,,,
+13,"Retaining Cap Set Screw (M2, provisional)",Steel,1,,,,
+14,Wall Plugs / Anchors (wall-dependent),Suitable wall fixing,4,,,,
+,TOTAL (existing PLA parts only),PLA,9,112.146,139.061,,1.4201
