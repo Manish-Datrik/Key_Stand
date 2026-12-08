@@ -1,121 +1,106 @@
+# Key Stand
+
 ## About the project
 
-The rotating key holder is a compact wall mounted storage solution designed to keep keys organised and easy to access. It uses a circular rotating disc with six individual key hooks. The disc rotates around a central axis, allowing users to reach their keys easily.
-Printables :- https://www.printables.com/model/1939101-key_stand
-## Project objectives
+The Key Stand is a wall-mounted key holder designed to keep keys organised and easy to reach. It has a round disc with six separate hooks. The disc can rotate through 360 degrees, making it easier to find and take the keys.
 
-- Design a compact wall mounted key holder.
-- Provide six separate positions for holding keys.
-- Create a smooth 360 degree rotating mechanism.
-- Keep the keys organised and easily accessible.
-- Design individual components that work together as one assembly.
-- Check clearances and movement before finalising the design.
+**Printables:** https://www.printables.com/model/1939101-key_stand
+
+## Objectives
+
+- Design a small wall-mounted key holder.
+- Provide six separate hooks for keys.
+- Allow the disc to rotate freely through 360 degrees.
+- Keep keys organised and easy to access.
+- Make separate parts that fit together properly.
+- Check the fit and movement of all parts.
 
 ## Features
 
 - Six individual key hooks.
-- 360 degree rotating disc.
+- 360-degree rotating disc.
 - Compact wall mounting plate.
-- Central shaft support.
-- Retaining cap to prevent the rotating disc from lifting.
-- Rounded edges for a cleaner finish.
-- Four mounting holes for wall installation.
-- Separate components connected through assembly joints.
+- Centre shaft for support.
+- Retaining cap to keep the disc in place.
+- Rounded edges for a neat finish.
+- Four holes for wall mounting.
+- Separate parts joined together to form the complete model.
 
 ## Components and dimensions
 
-| Component | Specifications |
+| Component | Dimensions |
 |---|---|
 | Wall mounting plate | 100 × 100 × 8 mm |
-| Corner fillets | 5 mm |
-| Mounting holes | 4 holes, Ø5 mm |
-| Mounting hole positions | ±40 mm in X and Y |
-| Central shaft support | Ø8 mm × 10 mm height |
-| Rotating disc | Ø80 mm × 6 mm |
+| Corner radius | 5 mm |
+| Mounting holes | 4 × Ø5 mm |
+| Hole positions | ±40 mm in X and Y |
+| Centre shaft support | Ø8 × 10 mm |
+| Rotating disc | Ø80 × 6 mm |
 | Disc centre hole | Ø8.5 mm |
 | Key hooks | 6 individual hooks |
 | Hook spacing | 60 degrees |
-| Disc edge fillets | 0.5 mm |
-| Hook edge fillets | 0.4 mm |
-| Retaining cap | Central retaining component |
+| Disc edge fillet | 0.5 mm |
+| Hook edge fillet | 0.4 mm |
+| Retaining cap | Centre retaining part |
 
-All dimensions are in millimetres unless specified otherwise.
+All dimensions are in millimetres.
 
-## Assembly structure
+## Main components
 
-The assembly contains the following components.
+The project contains nine main parts.
 
-1. Wall Mounting Plate.
-2. Rotating Disc.
-3. Key Hook 1.
-4. Key Hook 2.
-5. Key Hook 3.
-6. Key Hook 4.
-7. Key Hook 5.
-8. Key Hook 6.
-9. Retaining Cap.
+1. Wall Mounting Plate
+2. Rotating Disc
+3. Key Hook 1
+4. Key Hook 2
+5. Key Hook 3
+6. Key Hook 4
+7. Key Hook 5
+8. Key Hook 6
+9. Retaining Cap
 
-## Working mechanism
+## How it works
 
-The wall mounting plate remains fixed to the wall and supports the central shaft.
+The wall mounting plate is fixed to the wall and supports the rotating disc.
 
-The rotating disc is positioned over the central shaft using its centre hole. A revolute joint allows the disc to rotate around the vertical axis.
+The disc is fitted over the centre shaft and can turn freely. All six hooks are attached to the disc, so they move together when it rotates.
 
-The six key hooks are connected to the rotating disc using rigid joints. This ensures that all hooks move together whenever the disc rotates.
+A retaining cap is fitted over the centre shaft to keep the disc in position while allowing it to rotate.
 
-The retaining cap is fixed above the disc. It prevents the disc from lifting off the central support without restricting its rotation.
+## Assembly steps
 
-## Assembly instructions
+1. Create the wall mounting plate with four mounting holes and the centre shaft support.
+2. Fix the wall mounting plate in place.
+3. Position the rotating disc over the centre shaft.
+4. Connect the disc to the mounting plate so that it can rotate.
+5. Place all six hooks around the disc with equal spacing.
+6. Connect each hook firmly to the disc.
+7. Fit the retaining cap over the centre shaft.
+8. Check that all parts are properly aligned.
+9. Check that the disc rotates freely without hitting other parts.
+10. Save the completed assembly.
 
-1. Create a new design using Assembly Design.
-2. Model the wall mounting plate with four mounting holes and the central shaft support.
-3. Ground the wall mounting plate.
-4. Create the rotating disc with a centred hole and position it over the central shaft.
-5. Apply a revolute joint between the rotating disc and the wall mounting plate.
-6. Create six key hooks and arrange them evenly around the rotating disc at 60 degree intervals.
-7. Apply rigid joints between each key hook and the rotating disc.
-8. Create the retaining cap and position it above the rotating disc.
-9. Apply a rigid joint between the retaining cap and the wall mounting plate.
-10. Check component positions and clearances.
-11. Test the complete rotation and save the assembly.
+## Testing
 
-## Testing and validation
+The model was checked in Autodesk Fusion 360.
 
-The completed assembly was reviewed in Autodesk Fusion 360.
-
-- Verified that the wall mounting plate remains grounded.
-- Tested rotation at 15 degree intervals through a complete 360 degree turn.
-- Verified that all six hooks rotate together with the disc.
-- Checked that the retaining cap remains fixed.
-- Checked for interference between components during rotation.
-- Verified the spacing between the six key hooks.
+- Checked that the mounting plate stays in place.
+- Tested the disc rotation through 360 degrees at 15-degree intervals.
+- Checked that all six hooks rotate together.
+- Checked that the retaining cap stays in position.
+- Checked the spacing between the hooks.
+- Checked for unwanted contact between parts.
 - Reviewed the mounting holes and overall dimensions.
-- Added small fillets to improve the component finish.
+- Added small rounded edges for a better finish.
 
-The assembly passed the reported rotation and interference checks.
+## Software used
 
-## Tools and software
+- Autodesk Fusion 360
 
-- Autodesk Fusion 360.
-- Assembly Design.
-- Sketching and 3D modelling tools.
-- Revolute and rigid joints.
+## Project time
 
-## Project duration
-
-Total time spent on the project was 6 hours.
-
-## What I learned
-
-Through this project I gained more experience in creating individual components and connecting them through assembly joints. I also learned how to use revolute joints for rotational movement and rigid joints to keep components connected.
-
-The project helped me understand the importance of component alignment, clearances and movement testing when designing a mechanical product.
-<img width="925" height="529" alt="image" src="https://github.com/user-attachments/assets/30a14852-e57e-4203-b37e-5aad67132be0" />
-
-<img width="940" height="523" alt="image" src="https://github.com/user-attachments/assets/8e5318b5-96d7-4516-be80-740fdf01a311" />
-<img width="858" height="692" alt="image" src="https://github.com/user-attachments/assets/8d3248b4-bf5b-4a2d-8a8f-cca1b87b06e5" />
+Total time spent: **6.5 hours**
 
 
-## Conclusion
-
-The rotating key holder is a small functional CAD project that combines individual component modelling with mechanical assembly. Its rotating design provides convenient access to six key positions while keeping the overall structure compact and organised.
+<img width="1015" height="552" alt="image" src="https://github.com/user-attachments/assets/96e89303-ac19-4b6e-bcb3-58c44db95c19" />
+<img width="717" height="732" alt="image" src="https://github.com/user-attachments/assets/56b76bd9-297e-4080-ad55-8c859a492e21" />
