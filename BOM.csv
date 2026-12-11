@@ -1,16 +1,7 @@
-Item Number,Part Name,Material,Quantity,Volume (cm3),Weight (g),Unit Price (USD),Total Price (USD)
-1,Key Hook 1,PLA,1,0.321,0.398,0.0041,0.0041
-2,Key Hook 2,PLA,1,0.321,0.398,0.0041,0.0041
-3,Key Hook 3,PLA,1,0.321,0.398,0.0041,0.0041
-4,Key Hook 4,PLA,1,0.321,0.398,0.0041,0.0041
-5,Key Hook 5,PLA,1,0.321,0.398,0.0041,0.0041
-6,Key Hook 6,PLA,1,0.321,0.398,0.0041,0.0041
-7,Retaining Cap,PLA,1,0.742,0.92,0.0094,0.0094
-8,Rotating Disc,PLA,1,29.775,36.921,0.377,0.377
-9,Wall Mounting Plate,PLA,1,79.703,98.832,1.0091,1.0091
-10,Horizontal Support Arm (proposed),PLA,1,,,,
-11,Vertical Centre Shaft (proposed),PLA,1,,,,
-12,"Wall Mounting Screws (M4, provisional)",Steel,4,,,,
-13,"Retaining Cap Set Screw (M2, provisional)",Steel,1,,,,
-14,Wall Plugs / Anchors (wall-dependent),Suitable wall fixing,4,,,,
-,TOTAL (existing PLA parts only),PLA,9,112.146,139.061,,1.4201
+Item Number,Part Name,Part Number,Quantity,Material,Unit Price (USD),Total Price (USD)
+1,Wall Mounting Plate,KS-001,1,PLA,1.97,1.97
+2,Rotating Disc,KS-002,1,PLA,0.73,0.73
+3,Key Hook (1 to 6),KS-003,6,PLA,0.01,0.06
+4,Retaining Cap,KS-004,1,PLA,0.04,0.04
+5,"Retaining Screw M4x10 (ISO 7380-1 button head, M4 x 0.7 thread, 10 mm long)",KS-005,1,Steel,0.28,0.28
+,TOTAL,,10,,,3.08
