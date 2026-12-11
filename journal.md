@@ -60,3 +60,10 @@ Once all the components were in place I checked the joints and overall arrangeme
 ## description:
 Finally I reviewed the complete rotating key holder. I checked the component names and made sure the hooks moved together with the disc while the base and retaining cap stayed fixed. The assembly passed the rotation and interference checks. The main design work was completed and the project was ready for its final save and physical fastening details.
 
+# date:11/12
+# time spent:1.2hrs
+## description:
+Worked on improving the rotating disc assembly based on the reviewer feedback. Modified the retaining cap by adding a centre hole and adjusting its fit with the centre shaft so that the disc stays secured while rotating freely. Also increased the thickness of all six hook pegs to match the disc slots with a small fitting clearance. The main challenge was getting the correct fit without making the hooks too tight or loose.
+## Images
+<img width="1013" height="827" alt="image" src="https://github.com/user-attachments/assets/27ce249a-93b7-407b-9579-9cbd5d8bcc13" />
+<img width="1225" height="660" alt="image" src="https://github.com/user-attachments/assets/dad1cc13-82fc-4343-b1a3-8cc6295e1cc3" />
