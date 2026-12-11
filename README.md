@@ -122,6 +122,5 @@ The model was checked in Autodesk Fusion 360.
 
 Total time spent: **7 hours**
 
-
-<img width="1015" height="552" alt="image" src="https://github.com/user-attachments/assets/96e89303-ac19-4b6e-bcb3-58c44db95c19" />
-<img width="717" height="732" alt="image" src="https://github.com/user-attachments/assets/56b76bd9-297e-4080-ad55-8c859a492e21" />
+<img width="937" height="831" alt="image" src="https://github.com/user-attachments/assets/e08376be-d512-4b99-a6b6-82a6acd8a4ca" />
+<img width="903" height="666" alt="image" src="https://github.com/user-attachments/assets/46fb24ec-e900-46b1-820e-8811464a1483" />
